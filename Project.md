@@ -4,6 +4,9 @@ Welcome to the Gamehub-project wiki!
 ## Project Name
 Gamehub
 
+## Collaborator
+Xuan Ke, Yu Liu
+
 ## Problem Statement
 Nowadays, there is a phenomenon that game is more and more popular not only because it can be played, but because people could watch teams playing games, which is similar to traditional games like NBA, NFL, etc. Therefore, there will be huge demand for people watching games and get information of their favorite teams. Therefore, it's meaningful to build a gamer-oriented website under the circumstances.
 
