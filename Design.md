@@ -4,6 +4,6 @@ StockSim
 
 [[StockSim-project/Screen Shot 2017-12-08 at 5.00.40 PM.png]
 
-![ClassDiagram](StockSim-project/Screen Shot 2017-12-08 at 5.00.40 PM.png)
+![ClassDiagram](StockSim-project/ClassDiagram.png)
 
-![Page flow diagram](StockSim-project/Screen Shot 2017-12-08 at 5.00.51 PM.png)
+![Page flow diagram](StockSim-project/FlowDiagram.png)
