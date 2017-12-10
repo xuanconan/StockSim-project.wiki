@@ -31,6 +31,7 @@ Test steps:
 
 
 II. User to Domain Relationships
+
 User1: professor
 1. CRUD classes
 2. CRUD portfolios
