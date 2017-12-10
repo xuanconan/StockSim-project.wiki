@@ -21,11 +21,13 @@ Test steps:
 4. Go to stock and modify or delete his/her own stock
 
 User3: Admin
-1. with professors: delete professors, modify or delete professors' portfolios and stocks
-2. with students: delete students, modify or delete students' portfolios and stocks
+1. with professors: create professors, view, modify or delete professors' portfolios and stocks
+2. with students: create students, view, modify or delete students' portfolios and stocks
 
 Test steps:
 1. While logged in as admin, delete a professor or a student user
+
+
 
 
 II. User to Domain Relationships
@@ -40,6 +42,7 @@ User2: student
 3. CRUD stocks
 
 user3: admin
-1. CRUD students and professors
+2，CRUD stocks
+3. CRUD portfolios
 
 
