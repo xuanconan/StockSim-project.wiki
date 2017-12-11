@@ -58,6 +58,8 @@ For Admin:
 2. CRUD portfolio
 3. CRUD stock
 4. CRUD class
+
+
 For TA:
 1. view classes
 2，view stocks
