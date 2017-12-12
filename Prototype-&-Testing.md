@@ -58,7 +58,7 @@ user4: TA
 2. view stocks
 3. view portfolios
 
-user5: Manager
+user5: Organizer
 
 ## **Test User Domain Relationships:**
 
