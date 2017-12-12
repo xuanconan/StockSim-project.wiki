@@ -19,7 +19,7 @@ User4: TA
 User5: Manager
 1. with everyone: Organize trading competitions that everyone can attend
 
-**## Test User to User Relationships**
+## **Test User to User Relationships**
 
 For Professor (Alice/Alice)
 1. While logged in as professor, create a class for the students to join
@@ -34,11 +34,11 @@ For Admin (Charlie/Charlie)
 1. While logged in as admin, delete a professor or a student user
 
 For TA (dan/dan)
-1. While logged in as TA, check if can view every class, portfolio and stock
+1. While logged in as TA, check if can view class, portfolio and stock of every professor and student
 
 ## II. User to Domain Relationships
 
-User1: professor
+User1: professor 
 1. CRUD classes
 2. CRUD portfolios
 3. CRUD stocks
