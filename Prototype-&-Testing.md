@@ -17,6 +17,9 @@ User4: TA
 1. with professors: can view each class and all portfolios
 2. with students: can view each class and all portfolios and make comments
 
+User5: Manager
+1. with everyone: Organize trading competitions that everyone can attend
+
 II. User to Domain Relationships
 
 User1: professor
@@ -38,6 +41,9 @@ user4: TA
 1. view classes
 2，view stocks
 3. view portfolios
+
+user5: Manager
+
 
 
 III. Test steps:
