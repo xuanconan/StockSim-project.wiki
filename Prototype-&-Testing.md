@@ -116,10 +116,26 @@ For anonymous:
 
 
 Some test screenshots
-<img width="1201" alt="screen shot 2017-12-11 at 2 07 37 pm" src="https://user-images.githubusercontent.com/28968470/33849306-433d053e-de7e-11e7-800a-a7674032d7dd.png">
-<img width="393" alt="screen shot 2017-12-11 at 2 07 48 pm" src="https://user-images.githubusercontent.com/28968470/33849313-45617246-de7e-11e7-8206-6d23d79a6475.png">
+login page
+![screen shot 2017-12-13 at 2 20 30 am](https://user-images.githubusercontent.com/28968470/33926491-5888d6a0-dfac-11e7-9748-9b61dde1a538.png)
+
+Register
+![screen shot 2017-12-13 at 2 19 56 am](https://user-images.githubusercontent.com/28968470/33926490-570183a4-dfac-11e7-85f9-535ab4721988.png)
+
+After login
 <img width="414" alt="screen shot 2017-12-11 at 2 08 25 pm" src="https://user-images.githubusercontent.com/28968470/33849314-48197cfe-de7e-11e7-87c8-a2bc4cb117aa.png">
+
+Admin has most power
+![screen shot 2017-12-13 at 2 00 51 am](https://user-images.githubusercontent.com/28968470/33926550-9aa81bd6-dfac-11e7-878b-e330fceea4fb.png)
+
+Student can only check own class
 <img width="588" alt="screen shot 2017-12-11 at 2 08 57 pm" src="https://user-images.githubusercontent.com/28968470/33849318-4ad1585e-de7e-11e7-8da0-dc35ae11e6eb.png">
+
+Student can't modify class
 <img width="583" alt="screen shot 2017-12-11 at 2 09 09 pm" src="https://user-images.githubusercontent.com/28968470/33849321-4c4aa1ea-de7e-11e7-9bab-96bf7baed628.png">
+
+Professor can only modify own class
 <img width="852" alt="screen shot 2017-12-11 at 2 10 00 pm" src="https://user-images.githubusercontent.com/28968470/33849323-4d4238c4-de7e-11e7-96bb-a374434b6ebd.png">
+
+TA can't do any CUD
 <img width="845" alt="screen shot 2017-12-11 at 2 11 12 pm" src="https://user-images.githubusercontent.com/28968470/33849328-4e79eebc-de7e-11e7-983a-05e7d1885ebc.png">
