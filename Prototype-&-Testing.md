@@ -148,4 +148,4 @@ Some test screenshots
 ![screen shot 2017-12-13 at 2 27 54 am](https://user-images.githubusercontent.com/28968470/33926721-43a7a9a4-dfad-11e7-93c5-e59900a96abf.png)
 
 10. One can leave comments on others portfolios
-<img width="421" alt="screen shot 2017-12-13 at 1 51 36 pm" src="https://user-images.githubusercontent.com/28968470/33956608-1398e6fa-e00d-11e7-871f-d9f9c67a84a9.png">
+<img width="292" alt="screen shot 2017-12-13 at 1 56 11 pm" src="https://user-images.githubusercontent.com/28968470/33956714-6b548b7e-e00d-11e7-984b-87722120ead7.png">
