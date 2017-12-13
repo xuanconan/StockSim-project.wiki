@@ -2,7 +2,7 @@
 
 User1 : Professor
 1. with students: Create class for student to join, navigate to students' portfolio, view students' stock, show professor id in students' class list
-2. with admin: View the portfolio admin creates, modify or delete the portfolio
+2. with admin: View the portfolio admin creates, modify or delete own portfolio
 3. with organizer: view portfolios in competition
 4. Professors can view all portfolios
 
@@ -19,7 +19,7 @@ User3: Admin
 User4: TA
 1. with professors: can view each class and all portfolios of all professors
 2. with students: can view each class and all portfolios of all students and make comments
-3. TA can view all portfolios
+3. with organizer: can view all portfolios in any competition
 
 User5: Organizer
 1. with everyone: Organize trading competitions that everyone can attend
@@ -34,6 +34,7 @@ For Professor (Alice/Alice)
 2. Go to the class and view portfolios created by students
 3. Professor can't modify students' portfolios
 4. Professor can't modify another professor's class
+5. Professor can't modify competitions
 
 For Student (Bob/Bob)
 1. While logged in as students, check if the professor's id is on the class title and can join 1 class and 1 competition,
