@@ -3,49 +3,67 @@
 User1 : Professor
 1. with students: Create class for student to join, navigate to students' portfolio, view students' stock, show professor id in students' class list
 2. with admin: View the portfolio admin creates, modify or delete the portfolio
+3. with organizer: view portfolios in competition
+4. Professors can view all portfolios
 
 User2: Students
 1. with professors: join or drop a class, create portfolios for professor to view in the respective class, view professors' sample portfolios, view course professors
 2. with students: If enrolled in the same class, view the portfolio other students creates and make comments
 
 User3: Admin
-1. with professors: view, modify or delete professors' class, portfolios and stocks
-2. with students: view, modify or delete students' portfolios and stocks
+1. with professors: view, modify or delete professors, professors' class, portfolios and stocks
+2. with students: view, modify or delete students, students' portfolios and stocks
+3. with TA: view, modify or delete TA
+4. with organizer: view, modify or delete organizer, organizer's competition and portfolios
 
 User4: TA
 1. with professors: can view each class and all portfolios of all professors
 2. with students: can view each class and all portfolios of all students and make comments
+3. TA can view all portfolios
 
-User5: Manager
+User5: Organizer
 1. with everyone: Organize trading competitions that everyone can attend
+
+User6: Anonymous
+1. Can see some news
 
 ## **Test User to User Relationships**
 
 For Professor (Alice/Alice)
 1. While logged in as professor, create a class for the students to join
 2. Go to the class and view portfolios created by students
-3. Modify or delete class and class description for students
-4. Modify or delete students' stock
+3. Professor can't modify students' portfolios
+4. Professor can't modify another professor's class
 
 For Student (Bob/Bob)
-1. While logged in as students, check if the professor's id is on the class title
+1. While logged in as students, check if the professor's id is on the class title and can join 1 class and 1 competition,
+2. Students can't modify class information, or view portfolios in other classes
+3. Students can't modify others portfolios
 
 For Admin (Charlie/Charlie)
-1. While logged in as admin, delete a professor or a student user
+1. While logged in as admin, delete other users and their classes, portfolios
 
 For TA (dan/dan)
-1. While logged in as TA, check if can view class, portfolio and stock of every professor and student
+1. While logged in as TA, check if can view all classes, portfolio and stock of every professor and student
+2. TA can't modify any class/portfolio 
+
+For Organizer (lucy/lucy)
+1. While logged in as organizer, create competitions and check info in the competition 
+2. Organizer can't access normal classes
+
+User6: Anonymous
+1. Can see some news
 
 ## II. User to Domain Relationships
 
 User1: professor 
-1. CRUD classes
-2. CRUD portfolios
-3. CRUD stocks
+1. CUD own classes, R all classes
+2. CUD own portfolios, R all portfolios
+3. CUD own stocks, R all stocks
 
 User2: student
 1. join classes/drop classes
-2. create portfolios
+2. create/delete own portfolios
 3. CRUD stocks
 
 user3: admin
@@ -59,6 +77,11 @@ user4: TA
 3. view portfolios
 
 user5: Organizer
+1. CRUD own competition
+2. R competition portfolios
+
+User6: Anonymous
+1. R see some news
 
 ## **Test User Domain Relationships:**
 
@@ -73,6 +96,7 @@ For Student:
 4. Go to stock and modify or delete his/her own stock
 
 For Admin:
+1. CRUD users
 2. CRUD portfolio
 3. CRUD stock
 4. CRUD class
@@ -81,6 +105,15 @@ For TA:
 1. view classes
 2. view stocks
 3. view portfolios
+
+For organizer:
+1. CRUD competition
+2. view stocks
+3. view portfolios
+
+For anonymous:
+1. R news
+
 
 Some test screenshots
 <img width="1201" alt="screen shot 2017-12-11 at 2 07 37 pm" src="https://user-images.githubusercontent.com/28968470/33849306-433d053e-de7e-11e7-800a-a7674032d7dd.png">
