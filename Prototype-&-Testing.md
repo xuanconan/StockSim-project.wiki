@@ -147,3 +147,6 @@ Some test screenshots
 9.Organizer can't check normal class
 ![screen shot 2017-12-13 at 2 27 54 am](https://user-images.githubusercontent.com/28968470/33926721-43a7a9a4-dfad-11e7-93c5-e59900a96abf.png)
 
+10. One can leave comments on others portfolios
+![screen shot 2017-12-10 at 5 39 01 pm](https://user-images.githubusercontent.com/28968470/33956558-e8dc5aaa-e00c-11e7-89a3-0a561e8172fd.png)
+
