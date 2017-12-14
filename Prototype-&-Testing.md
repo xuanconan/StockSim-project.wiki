@@ -150,3 +150,6 @@ Some test screenshots
 
 10. One can leave comments on others portfolios
 <img width="292" alt="screen shot 2017-12-13 at 1 56 11 pm" src="https://user-images.githubusercontent.com/28968470/33956714-6b548b7e-e00d-11e7-984b-87722120ead7.png">
+
+11. Data saved in mLab mongoDB on heroku
+![screen shot 2017-12-14 at 3 15 18 pm](https://user-images.githubusercontent.com/28968470/34012439-bce6e110-e0e1-11e7-9f42-818dd9c36587.png)
