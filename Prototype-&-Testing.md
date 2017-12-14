@@ -153,3 +153,7 @@ Some test screenshots
 
 11. Data saved in mLab mongoDB on heroku
 ![screen shot 2017-12-14 at 3 15 18 pm](https://user-images.githubusercontent.com/28968470/34012439-bce6e110-e0e1-11e7-9f42-818dd9c36587.png)
+
+12. Buy and sell stocks
+![screen shot 2017-12-14 at 3 20 30 pm](https://user-images.githubusercontent.com/28968470/34012585-5bcf57b2-e0e2-11e7-8629-7309f8ca3fd7.png)
+![screen shot 2017-12-14 at 3 19 55 pm](https://user-images.githubusercontent.com/28968470/34012587-5e2e6c5a-e0e2-11e7-825d-08ecafdf8298.png)
