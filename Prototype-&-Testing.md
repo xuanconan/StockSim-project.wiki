@@ -118,15 +118,15 @@ For anonymous:
 
 Some test screenshots
 
-1.login page
+1.login page with Boomberg live news
 
 ![screen shot 2017-12-13 at 2 20 30 am](https://user-images.githubusercontent.com/28968470/33926491-5888d6a0-dfac-11e7-9748-9b61dde1a538.png)
 
-2. Register
+2. Register with different roles
 
 ![screen shot 2017-12-13 at 2 19 56 am](https://user-images.githubusercontent.com/28968470/33926490-570183a4-dfac-11e7-85f9-535ab4721988.png)
 
-3. After login
+3. After login, your profile page
 
 <img width="414" alt="screen shot 2017-12-11 at 2 08 25 pm" src="https://user-images.githubusercontent.com/28968470/33849314-48197cfe-de7e-11e7-87c8-a2bc4cb117aa.png">
 
@@ -145,7 +145,7 @@ Some test screenshots
 8. TA can't do any CUD
 <img width="845" alt="screen shot 2017-12-11 at 2 11 12 pm" src="https://user-images.githubusercontent.com/28968470/33849328-4e79eebc-de7e-11e7-983a-05e7d1885ebc.png">
 
-9.Organizer can't check normal class
+9.Organizer can't check normal class, but only competition
 ![screen shot 2017-12-13 at 2 27 54 am](https://user-images.githubusercontent.com/28968470/33926721-43a7a9a4-dfad-11e7-93c5-e59900a96abf.png)
 
 10. One can leave comments on others portfolios
