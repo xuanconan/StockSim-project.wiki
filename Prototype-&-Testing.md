@@ -151,7 +151,7 @@ Some test screenshots
 10. One can leave comments on others portfolios
 <img width="292" alt="screen shot 2017-12-13 at 1 56 11 pm" src="https://user-images.githubusercontent.com/28968470/33956714-6b548b7e-e00d-11e7-984b-87722120ead7.png">
 
-11. Data saved in mLab mongoDB on heroku but currently we have a 503 service unavailable error on heroku.
+11. Data saved in mLab mongoDB on heroku but currently we have a 503 service unavailable error on heroku. So the problem will be solved while we don't use Google finance API on Heroku as it will run over 500ms. So far we can't find any easy solution to fix the slow Google API.
 ![screen shot 2017-12-14 at 3 15 18 pm](https://user-images.githubusercontent.com/28968470/34012439-bce6e110-e0e1-11e7-9f42-818dd9c36587.png)
 
 12. Buy and sell stocks
