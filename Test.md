@@ -31,6 +31,7 @@ d. Search for and buy 100 shares of a new stock msft through the buy new link
 Following step II in the previous search for stocks, click on buy/sell stock toolbar to look at current stock price and other details.
 
 **IV. A user views all domain objects related to the user**
+
 **View all stocks of a user**
 a. log in with username Bob/Bob
 b. Navigate to the stock page and see the stocks aapl and msft listed on the page. 
@@ -51,6 +52,7 @@ a. Login with credentials Bob/Bob
 b. Navigate to the portfolios of Tom/Tom in the same class and leave a comment via the comment bar
 
 **VII. A domain object related to another domain object**
+
 **Add a stock to the portfolio**
 Repeat the steps in IV. 
 
