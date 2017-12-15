@@ -1,7 +1,8 @@
 
 **I. A user related to another user**
 
-View a list of students in the class/ the name of the professor for the class
+**View a list of students in the class/ the name of the professor for the class**
+
 a. Login with credentials Alice/Alice (professor)
 b. Navigate to my class using the "go to my class" button
 c. Add a class via the "add class" link, named Alice Section2
