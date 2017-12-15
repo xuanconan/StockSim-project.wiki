@@ -152,7 +152,10 @@ Some test screenshots
 <img width="292" alt="screen shot 2017-12-13 at 1 56 11 pm" src="https://user-images.githubusercontent.com/28968470/33956714-6b548b7e-e00d-11e7-984b-87722120ead7.png">
 
 11. Data saved in mLab mongoDB on heroku but currently we have a 503 service unavailable error on heroku. So the problem will be solved while we don't use Google finance API on Heroku as it will run over 500ms. So far we can't find any easy solution to fix the slow Google API.
+![screen shot 2017-12-15 at 12 08 54 am](https://user-images.githubusercontent.com/28968470/34027710-76cb8fa0-e12c-11e7-8a6e-4f9e54e90c85.png)
 ![screen shot 2017-12-14 at 3 15 18 pm](https://user-images.githubusercontent.com/28968470/34012439-bce6e110-e0e1-11e7-9f42-818dd9c36587.png)
+![screen shot 2017-12-14 at 11 45 47 pm](https://user-images.githubusercontent.com/28968470/34027735-9bb9f144-e12c-11e7-82df-f309f3d695d8.png)
+
 
 12. Buy and sell stocks
 ![screen shot 2017-12-14 at 11 38 17 pm](https://user-images.githubusercontent.com/28968470/34027040-1e56d6c6-e128-11e7-8166-8c7c8bcd6815.png)
