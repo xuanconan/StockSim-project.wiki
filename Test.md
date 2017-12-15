@@ -48,7 +48,7 @@ Repeat the steps in IV.
 
 **Comment on other people's portfolios**
 a. Login with credentials Bob/Bob
-b. Navigate to the portfolios of Tom/Tom in the same class and leave a comment
+b. Navigate to the portfolios of Tom/Tom in the same class and leave a comment via the comment bar
 
 **VII. A domain object related to another domain object**
 **Add a stock to the portfolio **
