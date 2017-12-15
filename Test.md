@@ -36,7 +36,7 @@ a. log in with username Bob/Bob
 b. Navigate to the stock page and see the stocks aapl and msft listed on the page. 
 c. Buy 100 shares of a new stock gool and see it listed on the page as well. 
 
-** V. A user views all other users related to the user**
+**V. A user views all other users related to the user**
 **View all active students of a professor**
 Repeat steps in I. 
 
