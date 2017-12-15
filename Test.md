@@ -55,7 +55,7 @@ Repeat the steps in IV.
 **VIII. An admin creates a user**
 register a new user from the register page
 
-**An admin lists all users**
+**IX.An admin lists all users**
 from clicking "Admin" button on profile page, routing to Admin dashboard.
 
 **X. An admin removes a user**
