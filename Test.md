@@ -51,7 +51,7 @@ a. Login with credentials Bob/Bob
 b. Navigate to the portfolios of Tom/Tom in the same class and leave a comment via the comment bar
 
 **VII. A domain object related to another domain object**
-**Add a stock to the portfolio **
+**Add a stock to the portfolio**
 Repeat the steps in IV. 
 
 **VIII. An admin creates a user**
