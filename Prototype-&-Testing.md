@@ -117,8 +117,7 @@ For anonymous:
 
 Some test screenshots
 
-1.login page with Boomberg live news
-
+1.login page with Boomberg live news 24/7
 ![screen shot 2017-12-13 at 2 20 30 am](https://user-images.githubusercontent.com/28968470/33926491-5888d6a0-dfac-11e7-9748-9b61dde1a538.png)
 
 2. Register with different roles
@@ -126,7 +125,6 @@ Some test screenshots
 ![screen shot 2017-12-13 at 2 19 56 am](https://user-images.githubusercontent.com/28968470/33926490-570183a4-dfac-11e7-85f9-535ab4721988.png)
 
 3. After login, your profile page with user's role and classes it's enrolled
-
 ![screen shot 2017-12-15 at 3 33 42 pm](https://user-images.githubusercontent.com/28968470/34059546-6bd15748-e1ad-11e7-873f-f3944ce24dde.png)
 
 
