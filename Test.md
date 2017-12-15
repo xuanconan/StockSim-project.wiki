@@ -37,10 +37,12 @@ b. Navigate to the stock page and see the stocks aapl and msft listed on the pag
 c. Buy 100 shares of a new stock gool and see it listed on the page as well. 
 
 **V. A user views all other users related to the user**
+
 **View all active students of a professor**
 Repeat steps in I. 
 
 **VI. A user related to a domain object**
+
 **Buy Stocks**
 Repeat the steps in IV. 
 
