@@ -130,7 +130,7 @@ Some test screenshots
 ![screen shot 2017-12-15 at 3 33 42 pm](https://user-images.githubusercontent.com/28968470/34059546-6bd15748-e1ad-11e7-873f-f3944ce24dde.png)
 
 
-4. Admin has most power
+4. Admin can see all users and their information, and it can delete any user
 ![screen shot 2017-12-13 at 2 00 51 am](https://user-images.githubusercontent.com/28968470/33926550-9aa81bd6-dfac-11e7-878b-e330fceea4fb.png)
 
 5.Student can only check own class
