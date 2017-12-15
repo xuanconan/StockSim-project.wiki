@@ -27,8 +27,8 @@ d. Search for and buy 100 shares of a new stock msft through the buy new link
 
 **III. A user views details of a particular domain object listed in the search results**
 
-**See details of news**
-Following step II.b in the previous search for news, click on the title of the news to see detals. 
+**See details of stock**
+Following step II in the previous search for stocks, click on buy/sell stock toolbar to look at current stock price and other details.
 
 **IV. A user views all domain objects related to the user**
 **View all stocks of a user**
@@ -52,10 +52,11 @@ b. Navigate to the portfolios of Tom/Tom in the same class and leave a comment
 **Add a stock to the portfolio **
 Repeat the steps in IV. 
 
+**VIII. An admin creates a user**
+register a new user from the register page
 
+**An admin lists all users**
+from clicking "Admin" button on profile page, routing to Admin dashboard.
 
-VIII. An admin creates a user from register a new user
-
-IX. An admin lists all users from clicking "Admin" button on profile page, routing to Admin dashboard.
-
-X. An admin removes a user: click delete to remove a user.
+**X. An admin removes a user**
+click delete to remove a user.
