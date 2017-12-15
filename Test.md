@@ -54,10 +54,8 @@ Repeat the steps in IV.
 
 
 
-VIII. An admin creates a user
+VIII. An admin creates a user from register a new user
 
-IX. An admin lists all users
+IX. An admin lists all users from clicking "Admin" button on profile page, routing to Admin dashboard.
 
-X. An admin edits/updates a particular user
-
-XI. An admin removes a user
+X. An admin removes a user: click delete to remove a user.
