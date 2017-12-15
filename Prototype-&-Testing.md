@@ -125,9 +125,10 @@ Some test screenshots
 
 ![screen shot 2017-12-13 at 2 19 56 am](https://user-images.githubusercontent.com/28968470/33926490-570183a4-dfac-11e7-85f9-535ab4721988.png)
 
-3. After login, your profile page
+3. After login, your profile page with user's role and classes it's enrolled
 
-<img width="414" alt="screen shot 2017-12-11 at 2 08 25 pm" src="https://user-images.githubusercontent.com/28968470/33849314-48197cfe-de7e-11e7-87c8-a2bc4cb117aa.png">
+![screen shot 2017-12-15 at 3 33 42 pm](https://user-images.githubusercontent.com/28968470/34059546-6bd15748-e1ad-11e7-873f-f3944ce24dde.png)
+
 
 4. Admin has most power
 ![screen shot 2017-12-13 at 2 00 51 am](https://user-images.githubusercontent.com/28968470/33926550-9aa81bd6-dfac-11e7-878b-e330fceea4fb.png)
