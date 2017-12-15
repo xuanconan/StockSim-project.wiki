@@ -4,11 +4,10 @@ User1 : Professor
 1. with students: Create class for student to join, navigate to students' portfolio, view students' stock, show professor id in students' class list
 2. with admin: View the portfolio admin creates, modify or delete own portfolio
 3. with organizer: view portfolios in competition
-4. Professors can view all portfolios
 
 User2: Students
 1. with professors: join or drop a class, create portfolios for professor to view in the respective class, view professors' sample portfolios, view course professors
-2. with students: If enrolled in the same class, view the portfolio other students creates and make comments
+2. with students: If enrolled in the same class, view the portfolio other people creates and make comments
 
 User3: Admin
 1. with professors: view, modify or delete professors, professors' class, portfolios and stocks
@@ -32,17 +31,17 @@ User6: Anonymous
 For Professor (Alice/Alice)
 1. While logged in as professor, create a class for the students to join
 2. Go to the class and view portfolios created by students
-3. Professor can't modify students' portfolios
-4. Professor can't modify another professor's class
-5. Professor can't modify competitions
+3. Check that professors can't modify students' portfolios
+4. Check that professors can't modify another professor's class
+5. Check that professors can't modify competitions
 
 For Student (Bob/Bob)
-1. While logged in as students, check if the professor's id is on the class title and can join 1 class and 1 competition,
-2. Students can't modify class information, or view portfolios in other classes
-3. Students can't modify others portfolios
+1. While logged in as students, check if the professor's id is on the class title and can join 1 class and 1 competition
+2. Check that students can't modify class information, or view portfolios in other classes
+3. Check that students can't modify others' portfolios
 
 For Admin (Charlie/Charlie)
-1. While logged in as admin, delete other users and their classes, portfolios
+1. While logged in as admin, check if the admin can delete all other users, classes, and portfolios
 
 For TA (dan/dan)
 1. While logged in as TA, check if can view all classes, portfolio and stock of every professor and student
@@ -58,9 +57,9 @@ User6: Anonymous
 ## II. User to Domain Relationships
 
 User1: professor 
-1. CUD own classes, R all classes
-2. CUD own portfolios, R all portfolios
-3. CUD own stocks, R all stocks
+1. CUD his/her own classes, R all classes
+2. CUD his/her own portfolios, R all portfolios
+3. CUD his/her own stocks, R all stocks
 
 User2: student
 1. join classes/drop classes
@@ -82,7 +81,7 @@ user5: Organizer
 2. R competition portfolios
 
 User6: Anonymous
-1. R see some news
+1. Can see some news
 
 ## **Test User Domain Relationships:**
 
@@ -113,7 +112,7 @@ For organizer:
 3. view portfolios
 
 For anonymous:
-1. R news
+1. View News
 
 
 Some test screenshots
